@@ -12,3 +12,28 @@ def test_compress_numbers_example_2():
     expected_res = [0, 1, 0]
     res = compress_numbers([0, 0, 1, 1, 0])
     assert res == expected_res
+
+def test_compress_numbers_all_numbers_equal_list():
+    """
+    Проверка работы функции compress_numbers с массивом одинаковых чисел
+    """
+    expected_res = [1]
+    res = compress_numbers([1, 1, 1, 1, 1])
+    assert res == expected_res
+
+def test_compress_numbers_single_element_list():
+    """
+    Проверка работы функции compress_numbers с массивом из одного числа
+    """
+    expected_res = [1]
+    res = compress_numbers([1])
+    assert res == expected_res
+
+def test_compress_numbers_empty_list():
+    """
+    Проверка работы функции compress_numbers с пустым массивом
+    """
+    expected_res = []
+    res = compress_numbers([])
+    assert res == expected_res
+
