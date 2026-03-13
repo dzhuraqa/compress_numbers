@@ -29,6 +29,16 @@ def test_compress_numbers_single_element_list():
     res = compress_numbers([1])
     assert res == expected_res
 
+
+def test_compress_numbers_without_duplicates():
+    """
+    Проверка работы функции compress_numbers с массивом без дубликатов
+    """
+    expected_res = [1, 2, 3, 4, 5]
+    res = compress_numbers([1, 2, 3, 4, 5])
+    assert res == expected_res
+
+
 def test_compress_numbers_empty_list():
     """
     Проверка работы функции compress_numbers с пустым массивом
