@@ -1,4 +1,4 @@
-def compress_numbers(numbers: list):
+def compress_numbers(numbers: list) -> list:
     """
     Возвращает массив, в котором удалены идущие подряд дубликаты
     """
