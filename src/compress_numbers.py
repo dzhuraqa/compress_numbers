@@ -1,12 +1,7 @@
-def compress_numbers(numbers: list) -> list:
-#    """
-#    Возвращает массив, в котором удалены идущие подряд дубликаты
-#    """
-#     numbers_copy = [str(num) for num in numbers]
-#     for index, num in enumerate(numbers_copy):
-#         if num[index] == num[index + 1]:
-#             numbers_copy.remove(num[index])
-#     return numbers_copy
+def compress_numbers(numbers: list):
+    """
+    Возвращает массив, в котором удалены идущие подряд дубликаты
+    """
     res = []
     numbers_copy = [str(num) for num in numbers]
     for index, num in enumerate(numbers_copy):
